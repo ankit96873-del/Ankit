@@ -1,0 +1,5 @@
+{
+  "name": "S.K Hair Saloon - AI Hairstyle Try-On",
+  "description": "An AI-powered web application for S.K Hair Saloon that allows users to try on different hairstyles virtually using their own photos with Gemini.",
+  "requestFramePermissions": []
+}
